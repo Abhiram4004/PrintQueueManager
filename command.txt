@@ -1,0 +1,14 @@
+# 🚀 Quick Commands for Print Queue Manager
+
+# 👉 Run the Streamlit app
+streamlit run main.py
+
+# 👉 Compile the C++ program (if code is changed)
+g++ print_queue.cpp -o print_queue.exe
+
+# 👉 Install Streamlit (1-time setup)
+pip install streamlit
+
+# 👉 Re-run the app if terminal is closed
+cd PrintQueueProject
+streamlit run main.py
